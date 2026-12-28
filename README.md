@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Git for Windows 2.56.1 logo" width="96"></p>
 <h1 align="center">Git for Windows 2.56.1</h1>
 <p align="center">Git Bash, Git GUI, gitk, OpenSSH and Git Credential Manager for Windows in a single installer</p>
-<p align="center"><b>Git for Windows 2.56.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Git for Windows 2.56.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2.56.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,33 +20,34 @@ The installer puts the whole Git toolchain on Windows: Git Bash in mintty with s
 
 ## Screenshots
 
-![Git Bash mintty window in MINGW64 running git clone of the git-for-windows repository and showing the receiving objects progress output](screenshots/git_bash_clone.png)
+![Git Bash mintty window in MINGW64 running git clone of the git-for-windows repository and showing the receiving objects progress output](screenshots/git-windows-2026-1.png)
 
-![Git Gui window for the cloned git repository showing a diff of a newly added file in the commit view](screenshots/git_gui_diff.png)
+![Git Gui window for the cloned git repository showing a diff of a newly added file in the commit view](screenshots/git-windows-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Git Bash with a POSIX shell:** mintty runs Bash 5.3.20 with a full set of GNU tools: sed, awk, grep, find, curl, ssh, tar, gzip, xz, perl and more, so shell scripts written for Linux usually run unchanged.
-
 - **Hardware-accelerated SHA-1:** New in 2.56.1.windows.2. Setting core.sha1dcBackend to accel switches to an accelerated C implementation, rust selects the Rust one where available, and the original collision-detecting code stays the default.
-
 - **Git GUI and gitk:** Git GUI stages files, builds commits and shows diffs in a Tk window; gitk browses the commit graph, branches and merge history with a visual diff pane.
-
 - **Git Credential Manager 3.1.0:** Signs in through the system browser with OAuth for GitHub, GitLab, Azure DevOps and Bitbucket, stores credentials in Windows Credential Manager and handles multi-factor accounts without typing tokens.
-
 - **Installer choices:** The installer selects the default editor, the line-ending policy (CRLF or LF), the Git executable on PATH, a credential helper, optional Windows Terminal integration and an experimental built-in file system monitor.
-
 - **Windows integration:** The MSYS2 runtime based on Cygwin 3.6.12 handles long paths, NTFS ACLs, symlinks, case sensitivity and 8.3 names. core.autocrlf and .gitattributes let a repository keep its own line-ending rules.
-
 - **OpenSSH and TLS:** A bundled OpenSSH client covers key-based and agent-based access, and SSH keys can be signed through Windows to let Git commits and tags show as verified on GitHub.
-
 - **Offline and portable use:** The portable archive runs from a USB drive without administrator rights, and the 2.56.1.windows.2 build fixes a crash where a sandbox that hides sh.exe could take git.exe down with it.
 
-## How it works
+## What's new in 2.56.1
+
+- **Git Bash with a POSIX shell**
+- **Hardware-accelerated SHA-1**
+- **Git GUI and gitk**
+- **Git Credential Manager 3.1.0**
+
+## How to install
 
 1. Press the download button on this page and save the installer for your architecture, x64 or ARM64, from the download page.
 2. Run the setup. Accept the license, pick a folder, then answer the option pages: default editor, line-ending policy, PATH entry, credential helper, line-ending conversion and terminal support.
@@ -127,6 +130,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: git windows 2026 · git windows 2026 free download · git windows 2026 full version · git windows 2026 offline installer · git windows 2026 windows 11 · git windows 2026 windows 10 · git windows 2026 setup · git windows 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
