@@ -30,7 +30,6 @@ The installer puts the whole Git toolchain on Windows: Git Bash in mintty with s
 
 ## Features
 
-
 - **Git Bash with a POSIX shell:** mintty runs Bash 5.3.20 with a full set of GNU tools: sed, awk, grep, find, curl, ssh, tar, gzip, xz, perl and more, so shell scripts written for Linux usually run unchanged.
 - **Hardware-accelerated SHA-1:** New in 2.56.1.windows.2. Setting core.sha1dcBackend to accel switches to an accelerated C implementation, rust selects the Rust one where available, and the original collision-detecting code stays the default.
 - **Git GUI and gitk:** Git GUI stages files, builds commits and shows diffs in a Tk window; gitk browses the commit graph, branches and merge history with a visual diff pane.
@@ -118,7 +117,6 @@ Use the download button on this page — it opens the Git for Windows 2.56.1 2.5
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -130,9 +128,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: git windows 2026 · git windows 2026 free download · git windows 2026 full version · git windows 2026 offline installer · git windows 2026 windows 11 · git windows 2026 windows 10 · git windows 2026 setup · git windows 2026 x64*
 
 ## Credits
 
