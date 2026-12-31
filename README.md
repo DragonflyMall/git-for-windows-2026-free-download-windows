@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Git for Windows 2.56.1 is the current release line. Git 2.56.1 was published on 10 November 2026, and the Windows build documented here, 2.56.1.windows.2, followed on 30 November 2026. The headline change in the Windows build is hardware-accelerated SHA-1: set core.sha1dcBackend to accel for a faster C implementation or to rust where available, and leave it unset for the original collision-detecting default. The release also brings Bash 5.3.20, Git Credential Manager 3.1.0 and an MSYS2 runtime based on Cygwin 3.6.12, and trims the startup cost of git.exe a little.
@@ -25,7 +25,7 @@ The installer puts the whole Git toolchain on Windows: Git Bash in mintty with s
 ![Git Gui window for the cloned git repository showing a diff of a newly added file in the commit view](screenshots/git-windows-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
