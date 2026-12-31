@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="Git for Windows 2.56.1 logo" width="96"></p>
-<h1 align="center">Git for Windows 2.56.1</h1>
+<h1 align="center">Git for Windows 2.56.1 — Installer, Git Bash and portable setup</h1>
 <p align="center">Git Bash, Git GUI, gitk, OpenSSH and Git Credential Manager for Windows in a single installer</p>
 <p align="center"><b>Git for Windows 2.56.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://gitforwindows.org/">gitforwindows.org</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_git-windows-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -48,7 +50,7 @@ The installer puts the whole Git toolchain on Windows: Git Bash in mintty with s
 
 ## How to install
 
-1. Press the download button on this page and save the installer for your architecture, x64 or ARM64, from the download page.
+1. Open the official download page and save the installer for your architecture, x64 or ARM64, from the download page.
 2. Run the setup. Accept the license, pick a folder, then answer the option pages: default editor, line-ending policy, PATH entry, credential helper, line-ending conversion and terminal support.
 3. Open Git Bash from the Start menu. The prompt shows the working directory and the current branch, and the first-run step is usually setting your name and email with git config --global user.name and user.email.
 4. Clone or initialise a repository: git clone https://github.com/<owner>/<repo> for an existing one, or git init inside an empty folder. git add, then git commit, then git push.
@@ -113,7 +115,21 @@ No, Git LFS is a separate package installed with git lfs install after downloadi
 <details>
 <summary>Where can I download Git for Windows 2.56.1 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the Git for Windows 2.56.1 2.56.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: git windows 2026 free download, git windows 2026 download for Windows.
+The official gitforwindows.org page links the 2.56.1 installer for x64 Windows, the PortableGit archive and the Windows 2 build on GitHub. Download from there or the git-scm.com Windows page, then compare the installer name with the release notes. Install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Should I add Git Bash to the Windows context menu?</summary>
+
+That is the optional Windows Explorer integration on the installer's last page. Tick Git Bash Here if you want right-click access to a shell in any folder; Git CMD uses the classic command prompt syntax.
+
+</details>
+
+<details>
+<summary>Where are Git credentials stored?</summary>
+
+Git Credential Manager stores them in Windows Credential Manager by default. Run git config --global credential.credentialStore to see the backend. For SSH keys look in %USERPROFILE%\.ssh.
 
 </details>
 
